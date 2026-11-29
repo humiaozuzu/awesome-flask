@@ -144,6 +144,7 @@ Tutorials, talks, and videos on this list are free. Paid courses are not accepte
 - [Flask-Paginate](https://github.com/lixxu/flask-paginate) - Pagination helpers for Flask.
 - [flask-s3](https://github.com/e-dard/flask-s3) - Serve Flask static assets from Amazon S3.
 - [Flask-SocketIO](https://github.com/miguelgrinberg/Flask-SocketIO) - Socket.IO integration for Flask.
+- [flask-spurl](https://github.com/bashu/flask-spurl) - Build and change URLs in Jinja templates: add, set, toggle or remove query parameters without breaking the rest of the URL.
 - [Frozen-Flask](https://github.com/Frozen-Flask/Frozen-Flask) - Freezes a Flask app into a static site.
 
 ## Resources
