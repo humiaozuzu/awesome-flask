@@ -100,6 +100,7 @@ Tutorials, talks, and videos on this list are free. Paid courses are not accepte
 - [OpenTelemetry](https://github.com/open-telemetry/opentelemetry-python-contrib) - Tracing and metrics instrumentation, including Flask.
 - [pytest-flask](https://github.com/pytest-dev/pytest-flask) - Pytest fixtures for Flask applications.
 - [Sentry](https://github.com/getsentry/sentry-python) - Error tracking SDK with a Flask integration.
+- [pypi-package-metadata-releases-mcp](https://github.com/theluckystrike/pypi-package-metadata-releases-mcp) - Zero-key MCP server for querying PyPI package metadata, release history, and dependency constraints.
 
 ### Email
 
