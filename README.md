@@ -159,6 +159,7 @@ Tutorials, talks, and videos on this list are free. Paid courses are not accepte
 - [The Flask Mega-Tutorial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world) - Long-form series covering a full Flask application.
 - [Discover Flask](https://github.com/realpython/discover-flask) - Full-stack Flask series from Real Python.
 - [Flaskr TDD](https://github.com/mjhea0/flaskr-tdd) - Introduction to Flask, test-driven development, and JavaScript.
+- [TrustCaptcha CAPTCHA integration for Flask](https://docs.trustcomponent.com/captcha/frameworks/flask/) - Shows server-side CAPTCHA verification for a Flask form, with route and decorator examples.
 
 ### Books
 
