@@ -122,6 +122,7 @@ Tutorials, talks, and videos on this list are free. Paid courses are not accepte
 - [Flask-Bcrypt](https://github.com/maxcountryman/flask-bcrypt) - Bcrypt password hashing.
 - [Flask-CORS](https://github.com/corydolphin/flask-cors) - Cross-Origin Resource Sharing (CORS) support.
 - [Flask-Limiter](https://github.com/alisaifee/flask-limiter) - Rate limiting for Flask routes.
+- [Flask-RASP](https://github.com/EyalSec/flask-rasp) - Reports or blocks shell commands, `eval`, pickle loads, and outbound connections per request.
 - [Flask-SeaSurf](https://github.com/maxcountryman/flask-seasurf) - CSRF protection for Flask.
 - [Flask-Talisman](https://github.com/wntrblm/flask-talisman) - HTTPS enforcement and security headers.
 
